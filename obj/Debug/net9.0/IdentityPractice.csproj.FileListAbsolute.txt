@@ -1,0 +1,8 @@
+C:\Users\ASUS\IdentityPractice\obj\Debug\net9.0\IdentityPractice.csproj.AssemblyReference.cache
+C:\Users\ASUS\IdentityPractice\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\ASUS\IdentityPractice\obj\Debug\net9.0\IdentityPractice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\IdentityPractice\obj\Debug\net9.0\IdentityPractice.AssemblyInfoInputs.cache
+C:\Users\ASUS\IdentityPractice\obj\Debug\net9.0\IdentityPractice.AssemblyInfo.cs
+C:\Users\ASUS\IdentityPractice\obj\Debug\net9.0\IdentityPractice.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\IdentityPractice\obj\Debug\net9.0\IdentityPractice.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\ASUS\IdentityPractice\obj\Debug\net9.0\IdentityPractice.MvcApplicationPartsAssemblyInfo.cache
